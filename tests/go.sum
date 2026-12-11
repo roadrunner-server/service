@@ -37,8 +37,8 @@ github.com/roadrunner-server/goridge/v4 v4.0.2 h1:oglD9obOixdW0uAXxjt7PZIpcz2JEF
 github.com/roadrunner-server/goridge/v4 v4.0.2/go.mod h1:3SZ4+hORu31t5jmFnSMeRlWsyDA1EJwLBgdJ9+dPYRs=
 github.com/roadrunner-server/informer/v6 v6.0.0 h1:h4J1fvbUYJJQ9pxIFw2BCAjFCGOr85N/SPoeOwabxVA=
 github.com/roadrunner-server/informer/v6 v6.0.0/go.mod h1:289u6hnZCwzHSR+V1OIYkPScC0Zbb2lKKoNDgpSfZqg=
-github.com/roadrunner-server/pool/v2 v2.0.1 h1:xYJZCdbNkqi6tn38vxxCcsC6Vj+zSFK6vL6fS7nGHn0=
-github.com/roadrunner-server/pool/v2 v2.0.1/go.mod h1:kXnJj3tvtrUsiwvNFFf2eNJn3DlC2UL+fHuz7tfNMPw=
+github.com/roadrunner-server/pool/v2 v2.1.0 h1:asLGZV9dbxD14sZ5t/Eaxf14GUDwqS4xUMj9u/SaLr8=
+github.com/roadrunner-server/pool/v2 v2.1.0/go.mod h1:UBao66hA43zhBh0rMmPHpcSqYAnGH3+gf15RNvC2TPc=
 github.com/roadrunner-server/resetter/v6 v6.0.0 h1:EIsV+ycJ1309CoyO1NcSNKGzbeRnIhGsQaVP30XxQh0=
 github.com/roadrunner-server/resetter/v6 v6.0.0/go.mod h1:JtohrcwpIM+Hx8b0vn1T3DIn1v4o7XgI6sG8IpAiEdU=
 github.com/roadrunner-server/rpc/v6 v6.1.0 h1:eNkepCoLpCSuIH+vTyDC3B6Y2XQ0LivANIFp9Rls8+w=
@@ -81,7 +81,7 @@ golang.org/x/sys v0.0.0-20190916202348-b4ddaad3f8a3/go.mod h1:h1NjWce9XRLGQEsW7w
 golang.org/x/sys v0.1.0/go.mod h1:oPkhp1MJrh7nUepCBck5+mAzfO9JrbApNNgaTdGDITg=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
 golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
 google.golang.org/protobuf v1.36.12/go.mod h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco=

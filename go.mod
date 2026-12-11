@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/roadrunner-server/api-go/v6 v6.1.0
 	github.com/roadrunner-server/errors v1.6.0
-	github.com/roadrunner-server/pool/v2 v2.0.1
+	github.com/roadrunner-server/pool/v2 v2.1.0
 	github.com/shirou/gopsutil v3.21.11+incompatible
 	github.com/stretchr/testify v1.12.1
 )
