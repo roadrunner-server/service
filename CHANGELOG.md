@@ -1,8 +1,7 @@
 # Changelog
 
-## [6.0.1](https://github.com/roadrunner-server/service/compare/v6.0.0...v6.0.1) (2026-12-23)
+## 6.0.1 (2026-12-23)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **release:** prepare v6.0.1 release ([9c78533](https://github.com/roadrunner-server/service/commit/9c78533a163032e60bca11a314df24593ddfda23))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/api-go/v6` to `v6.1.0`, `github.com/roadrunner-server/errors` to `v1.6.0`, `github.com/roadrunner-server/pool/v2` to `v2.1.0`, `github.com/roadrunner-server/goridge/v4` to `v4.0.2`, `golang.org/x/sys` to `v0.51.0`, and the Go toolchain to `go1.27.5`.
