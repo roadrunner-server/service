@@ -10,7 +10,7 @@ require (
 	github.com/roadrunner-server/endure/v2 v2.7.2
 	github.com/roadrunner-server/goridge/v4 v4.0.2
 	github.com/roadrunner-server/informer/v6 v6.0.1
-	github.com/roadrunner-server/pool/v2 v2.1.0
+	github.com/roadrunner-server/pool/v2 v2.1.1
 	github.com/roadrunner-server/resetter/v6 v6.0.0
 	github.com/roadrunner-server/rpc/v6 v6.1.0
 	github.com/roadrunner-server/service/v6 v6.0.1
