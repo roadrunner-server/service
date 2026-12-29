@@ -1,11 +1,10 @@
 # Changelog
 
-## [6.0.2](https://github.com/roadrunner-server/service/compare/v6.0.1...v6.0.2) (2026-12-29)
+## 6.0.2 (2026-12-29)
 
+### 🎯 Core
 
-### Miscellaneous Chores
-
-* **deps:** update core RoadRunner dependencies ([a3ba5d5](https://github.com/roadrunner-server/service/commit/a3ba5d558572b1561e4294ac48dcb4c1d3231e8f))
+- 📦 **Dependencies**: Update `github.com/roadrunner-server/pool/v2` to `v2.1.1`, `github.com/roadrunner-server/api-go/v6` to `v6.1.1`, and refresh test dependencies.
 
 ## 6.0.1 (2026-12-23)
 
